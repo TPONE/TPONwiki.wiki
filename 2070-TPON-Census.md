@@ -23,12 +23,12 @@ The 2070 TPON Census can be found at: [tinyurl.com/2070TPONCensus](tinyurl.com/2
 ## Questions
 
 The 2070 Census used Google Forms asking six basic questions:
-    What is your TPON first and last name?
-    What is your current political party?
-    When did you join TPON? (Please give the exact date. If you do not know the day, please give the month and year)
-    What is your main job in TPON? (Be general and list only one)
-    Who is your current avatar/character? 
-    What is your TPON home state?
+1. What is your TPON first and last name?
+2. What is your current political party?
+3. When did you join TPON? (Please give the exact date. If you do not know the day, please give the month and year)
+4. What is your main job in TPON? (Be general and list only one)
+5. Who is your current avatar/character?
+6. What is your TPON home state?
 
 Historian Morecraft also hosted 4 non-required and anonymous exit-questions:
 
